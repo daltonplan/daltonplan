@@ -2,7 +2,7 @@
     $('#remove').on('show.bs.modal', function (event) {
         var button = $(event.relatedTarget);
         var modal = $(this);
-        modal.find('.remove-name').html(button.data('name'));
+        modal.find('.remove-name').text(button.data('name'));
         modal.find('.remove-handle').attr("href", button.data('link'));
     })
 </script>
